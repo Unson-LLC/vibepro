@@ -4423,3 +4423,24 @@ Version-history projection now reads the documented SemVer token in the channel 
 なし
 
 <!-- vibepro-release-pr:625:end -->
+
+<!-- vibepro-release-pr:626:start -->
+## [#626](https://github.com/Unson-LLC/vibepro/pull/626) Remove CI runner backup branches (UNS-6281)
+
+- Author: @sintariran
+- Merged: 2026-11-28T23:16:31Z
+- Commit: `27e5b178b4938cc789fa637acd152dacc52f3d89`
+
+### Change Summary
+
+なし
+
+### Compatibility
+
+なし
+
+### User Action
+
+なし
+
+<!-- vibepro-release-pr:626:end -->

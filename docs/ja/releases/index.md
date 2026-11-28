@@ -857,3 +857,7 @@ VibeProで何が変わったかを、公開版と開発中の変更を分けて�
 <!-- vibepro-release-index-pr:625:start -->
 - [PR #625](https://github.com/Unson-LLC/vibepro/pull/625) — [2026-11](/ja/releases/2026-11): chore(dependabot): remove .github/dependabot.yml to stop automated PRs (Item #251)
 <!-- vibepro-release-index-pr:625:end -->
+
+<!-- vibepro-release-index-pr:626:start -->
+- [PR #626](https://github.com/Unson-LLC/vibepro/pull/626) — [2026-11](/ja/releases/2026-11): Remove CI runner backup branches (UNS-6281)
+<!-- vibepro-release-index-pr:626:end -->
